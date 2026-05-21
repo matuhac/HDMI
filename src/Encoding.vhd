@@ -130,7 +130,7 @@ if rising_edge(clk) then
     elsif video_active = '0' then
 
         disparity <= (others => '0');
-        --vyber kontrolnich signalu
+        --vyber kontrolnich signalu, kdyz je neaktivni video signal
         case case_select is
             when "00"   => Stage_2_vector <= CTRL_SYMBOLS(0);
             when "01"   => Stage_2_vector <= CTRL_SYMBOLS(1);
@@ -144,7 +144,7 @@ if rising_edge(clk) then
         difference := ones_count - zero_count;
 
         if disparity = 0 or ones_in_stage_1 = 4 then
-            --vyrovnana disparita, zadne zmeny
+            --vyrovnany pocet jednicek a nul
             Stage_2_vector(9)             <= NOT Stage_1_vector(8);
             Stage_2_vector(8)             <= Stage_1_vector(8);
 
@@ -161,7 +161,7 @@ if rising_edge(clk) then
             else    
                 disparity <= disparity + difference;
             end if;
-
+        --nevyrovnany pocet jednicek a nul
         elsif (disparity > 0 AND ones_in_stage_1 > 4) OR (disparity < 0 AND ones_in_stage_1 < 4) then
             Stage_2_vector(9)             <= '1';
             Stage_2_vector(8)             <= Stage_1_vector(8);
@@ -173,6 +173,7 @@ if rising_edge(clk) then
             else
                 disparity <= disparity - difference;
             end if;
+        --zadne zmeny
         else
             Stage_2_vector(9)             <= '0';
             Stage_2_vector(8)             <= Stage_1_vector(8);

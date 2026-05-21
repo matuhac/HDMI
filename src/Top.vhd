@@ -2,9 +2,6 @@ library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 
---library gowin;
---use gowin.components.all;
-
 entity Top is
 port(
     clk         :   in  std_logic;
@@ -173,7 +170,7 @@ CLKDIVIDER: Gowin_CLKDIV
         calib => '1'
     );
 
-
+--bufferovani clock signalu
 bufg_clock_1: BUFG
 port map( 
     I => pixel_clock_5x_raw,
