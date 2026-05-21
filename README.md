@@ -8,9 +8,9 @@ Projekt je vytvořen pro desku Tang Nano 9K s čipem GW1NR-9C od GowinSemiconduc
 
 Kód byl vypracován pomocí jazyka VHDL.
 
-![alt text](https://github.com/matuhac/HDMI/blob/main/Sachovnice.png "Vysledna sachovnice")
+![alt text](https://github.com/matuhac/HDMI/blob/main/img/Sachovnice.png "Vysledna sachovnice")
 
-![alt text](https://github.com/matuhac/HDMI/blob/main/TangNano.png "pozita platforma")
+![alt text](https://github.com/matuhac/HDMI/blob/main/img/TangNano.png "pozita platforma")
 
 Byly vypracovány následující jednotky:
 Generátor šachovnice
