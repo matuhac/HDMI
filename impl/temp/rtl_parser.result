@@ -1,0 +1,68 @@
+[
+ {
+  "InstFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Top.vhd",
+  "InstLine" : 8,
+  "InstName" : "Top",
+  "ModuleFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Top.vhd",
+  "ModuleLine" : 8,
+  "ModuleName" : "Top",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Top.vhd",
+    "InstLine" : 106,
+    "InstName" : "enkodovani_red",
+    "ModuleFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Encoding.vhd",
+    "ModuleLine" : 9,
+    "ModuleName" : "EncodingUnit"
+   },
+   {
+    "InstFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Top.vhd",
+    "InstLine" : 117,
+    "InstName" : "enkodovani_green",
+    "ModuleFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Encoding.vhd",
+    "ModuleLine" : 9,
+    "ModuleName" : "EncodingUnit"
+   },
+   {
+    "InstFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Top.vhd",
+    "InstLine" : 128,
+    "InstName" : "enkodovani_blue",
+    "ModuleFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Encoding.vhd",
+    "ModuleLine" : 9,
+    "ModuleName" : "EncodingUnit"
+   },
+   {
+    "InstFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Top.vhd",
+    "InstLine" : 139,
+    "InstName" : "VidGen",
+    "ModuleFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/VideoTimingGen.vhd",
+    "ModuleLine" : 7,
+    "ModuleName" : "VidTimGen"
+   },
+   {
+    "InstFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Top.vhd",
+    "InstLine" : 150,
+    "InstName" : "Pattern",
+    "ModuleFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/PatternGen.vhd",
+    "ModuleLine" : 7,
+    "ModuleName" : "PatternGen"
+   },
+   {
+    "InstFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Top.vhd",
+    "InstLine" : 160,
+    "InstName" : "PLL_250MHz",
+    "ModuleFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/rPLL_unit/rPLL_unit.vhd",
+    "ModuleLine" : 13,
+    "ModuleName" : "rPLL_unit"
+   },
+   {
+    "InstFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/Top.vhd",
+    "InstLine" : 168,
+    "InstName" : "CLKDIVIDER",
+    "ModuleFile" : "D:/MojeData/Projekty/HDMI/HDMI/src/gowin_clkdiv/gowin_clkdiv.vhd",
+    "ModuleLine" : 13,
+    "ModuleName" : "Gowin_CLKDIV"
+   }
+  ]
+ }
+]

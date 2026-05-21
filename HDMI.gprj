@@ -1,0 +1,16 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW1NR-9C" pn="GW1NR-LV9QN88PC6/I5">gw1nr9c-004</Device>
+    <FileList>
+        <File path="src/Encoding.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/PatternGen.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/Top.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/VideoTimingGen.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/gowin_clkdiv/gowin_clkdiv.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/rPLL_unit/rPLL_unit.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/HDMI.cst" type="file.cst" enable="1"/>
+    </FileList>
+</Project>

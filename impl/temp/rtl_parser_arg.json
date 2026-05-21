@@ -1,0 +1,43 @@
+{
+ "Device" : "GW1NR-9C",
+ "Files" : [
+  {
+   "Library" : "work",
+   "Path" : "D:/MojeData/Projekty/HDMI/HDMI/src/Encoding.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "D:/MojeData/Projekty/HDMI/HDMI/src/PatternGen.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "D:/MojeData/Projekty/HDMI/HDMI/src/Top.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "D:/MojeData/Projekty/HDMI/HDMI/src/VideoTimingGen.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "D:/MojeData/Projekty/HDMI/HDMI/src/gowin_clkdiv/gowin_clkdiv.vhd",
+   "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "D:/MojeData/Projekty/HDMI/HDMI/src/rPLL_unit/rPLL_unit.vhd",
+   "Type" : "vhdl"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "D:/MojeData/Projekty/HDMI/HDMI/impl/temp/rtl_parser.result",
+ "Top" : "Top",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_2008"
+}
