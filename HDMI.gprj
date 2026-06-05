@@ -10,6 +10,7 @@
         <File path="src/Top.vhd" type="file.vhdl" enable="1"/>
         <File path="src/VideoTimingGen.vhd" type="file.vhdl" enable="1"/>
         <File path="src/gowin_clkdiv/gowin_clkdiv.vhd" type="file.vhdl" enable="1"/>
+        <File path="src/gowin_dpb/gowin_dpb.vhd" type="file.vhdl" enable="1"/>
         <File path="src/rPLL_unit/rPLL_unit.vhd" type="file.vhdl" enable="1"/>
         <File path="src/HDMI.cst" type="file.cst" enable="1"/>
     </FileList>

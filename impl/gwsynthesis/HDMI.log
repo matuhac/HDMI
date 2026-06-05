@@ -1,29 +1,33 @@
 GowinSynthesis start
 Running parser ...
-Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\src\Encoding.vhd'
-Analyzing entity 'encodingunit'("D:\MojeData\Projekty\HDMI\src\Encoding.vhd":9)
-Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\src\Encoding.vhd":21)
-Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\src\PatternGen.vhd'
-Analyzing entity 'patterngen'("D:\MojeData\Projekty\HDMI\src\PatternGen.vhd":7)
-Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\src\PatternGen.vhd":20)
-Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\src\VideoTimingGen.vhd'
-Analyzing entity 'vidtimgen'("D:\MojeData\Projekty\HDMI\src\VideoTimingGen.vhd":7)
-Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\src\VideoTimingGen.vhd":19)
-Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\src\rPLL_unit\rPLL_unit.vhd'
-Analyzing entity 'rpll_unit'("D:\MojeData\Projekty\HDMI\src\rPLL_unit\rPLL_unit.vhd":13)
-Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\src\rPLL_unit\rPLL_unit.vhd":22)
-Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\src\Top.vhd'
-Analyzing entity 'top'("D:\MojeData\Projekty\HDMI\src\Top.vhd":8)
-Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\src\Top.vhd":19)
-Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\src\gowin_clkdiv\gowin_clkdiv.vhd'
-Analyzing entity 'gowin_clkdiv'("D:\MojeData\Projekty\HDMI\src\gowin_clkdiv\gowin_clkdiv.vhd":13)
-Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\src\gowin_clkdiv\gowin_clkdiv.vhd":22)
-Processing 'Top(behavioral)'("D:\MojeData\Projekty\HDMI\src\Top.vhd":8)
-Processing 'EncodingUnit(behavioral)'("D:\MojeData\Projekty\HDMI\src\Encoding.vhd":9)
-Processing 'VidTimGen(behavioral)'("D:\MojeData\Projekty\HDMI\src\VideoTimingGen.vhd":7)
-Processing 'PatternGen(behavioral)'("D:\MojeData\Projekty\HDMI\src\PatternGen.vhd":7)
-Processing 'rPLL_unit(Behavioral)'("D:\MojeData\Projekty\HDMI\src\rPLL_unit\rPLL_unit.vhd":13)
-Processing 'Gowin_CLKDIV(Behavioral)'("D:\MojeData\Projekty\HDMI\src\gowin_clkdiv\gowin_clkdiv.vhd":13)
+Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\HDMI\src\Encoding.vhd'
+Analyzing entity 'encodingunit'("D:\MojeData\Projekty\HDMI\HDMI\src\Encoding.vhd":9)
+Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\HDMI\src\Encoding.vhd":21)
+Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\HDMI\src\PatternGen.vhd'
+Analyzing entity 'patterngen'("D:\MojeData\Projekty\HDMI\HDMI\src\PatternGen.vhd":7)
+Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\HDMI\src\PatternGen.vhd":21)
+Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\HDMI\src\VideoTimingGen.vhd'
+Analyzing entity 'vidtimgen'("D:\MojeData\Projekty\HDMI\HDMI\src\VideoTimingGen.vhd":7)
+Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\HDMI\src\VideoTimingGen.vhd":19)
+Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\HDMI\src\rPLL_unit\rPLL_unit.vhd'
+Analyzing entity 'rpll_unit'("D:\MojeData\Projekty\HDMI\HDMI\src\rPLL_unit\rPLL_unit.vhd":13)
+Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\HDMI\src\rPLL_unit\rPLL_unit.vhd":22)
+Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\HDMI\src\gowin_dpb\gowin_dpb.vhd'
+Analyzing entity 'gowin_dpb'("D:\MojeData\Projekty\HDMI\HDMI\src\gowin_dpb\gowin_dpb.vhd":13)
+Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\HDMI\src\gowin_dpb\gowin_dpb.vhd":34)
+Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\HDMI\src\Top.vhd'
+Analyzing entity 'top'("D:\MojeData\Projekty\HDMI\HDMI\src\Top.vhd":5)
+Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\HDMI\src\Top.vhd":17)
+Analyzing VHDL file 'D:\MojeData\Projekty\HDMI\HDMI\src\gowin_clkdiv\gowin_clkdiv.vhd'
+Analyzing entity 'gowin_clkdiv'("D:\MojeData\Projekty\HDMI\HDMI\src\gowin_clkdiv\gowin_clkdiv.vhd":13)
+Analyzing architecture 'behavioral'("D:\MojeData\Projekty\HDMI\HDMI\src\gowin_clkdiv\gowin_clkdiv.vhd":22)
+Processing 'Top(behavioral)'("D:\MojeData\Projekty\HDMI\HDMI\src\Top.vhd":5)
+Processing 'EncodingUnit(behavioral)'("D:\MojeData\Projekty\HDMI\HDMI\src\Encoding.vhd":9)
+Processing 'VidTimGen(behavioral)'("D:\MojeData\Projekty\HDMI\HDMI\src\VideoTimingGen.vhd":7)
+Processing 'PatternGen(behavioral)'("D:\MojeData\Projekty\HDMI\HDMI\src\PatternGen.vhd":7)
+Processing 'rPLL_unit(Behavioral)'("D:\MojeData\Projekty\HDMI\HDMI\src\rPLL_unit\rPLL_unit.vhd":13)
+Processing 'Gowin_CLKDIV(Behavioral)'("D:\MojeData\Projekty\HDMI\HDMI\src\gowin_clkdiv\gowin_clkdiv.vhd":13)
+Processing 'Gowin_DPB(Behavioral)'("D:\MojeData\Projekty\HDMI\HDMI\src\gowin_dpb\gowin_dpb.vhd":13)
 NOTE  (EX0101) : Current top module is "Top"
 [5%] Running netlist conversion ...
 Running device independent optimization ...
@@ -41,6 +45,6 @@ Running technical mapping ...
 [75%] Tech-Mapping Phase 2 completed
 [80%] Tech-Mapping Phase 3 completed
 [90%] Tech-Mapping Phase 4 completed
-[95%] Generate netlist file "D:\MojeData\Projekty\HDMI\impl\gwsynthesis\HDMI.vg" completed
-[100%] Generate report file "D:\MojeData\Projekty\HDMI\impl\gwsynthesis\HDMI_syn.rpt.html" completed
+[95%] Generate netlist file "D:\MojeData\Projekty\HDMI\HDMI\impl\gwsynthesis\HDMI.vg" completed
+[100%] Generate report file "D:\MojeData\Projekty\HDMI\HDMI\impl\gwsynthesis\HDMI_syn.rpt.html" completed
 GowinSynthesis finish

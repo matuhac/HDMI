@@ -1,8 +1,8 @@
--d D:\MojeData\Projekty\HDMI\impl\gwsynthesis\HDMI.vg
+-d D:\MojeData\Projekty\HDMI\HDMI\impl\gwsynthesis\HDMI.vg
 -p GW1NR-9C-QFN88P-6
 -pn GW1NR-LV9QN88PC6/I5
--cst D:\MojeData\Projekty\HDMI\src\HDMI.cst
--cfg D:\MojeData\Projekty\HDMI\impl\pnr\device.cfg
+-cst D:\MojeData\Projekty\HDMI\HDMI\src\HDMI.cst
+-cfg D:\MojeData\Projekty\HDMI\HDMI\impl\pnr\device.cfg
 -bit
 -tr
 -ph

@@ -11,6 +11,7 @@ y_size : positive := 80
 );
 port(
     clk             :   in std_logic;
+    tlacitko        :   in std_logic;
     x               :   in integer range 0 to 800;
     y               :   in integer range 0 to 525;
     data            :   out std_logic_vector(23 downto 0)
@@ -61,14 +62,14 @@ data_proc: process(clk)
 begin
 
 if rising_edge(clk) then
-
+    --kontrola zda jsme uvnitr generovaneho obrazu
     if x < 640 AND y < 480 then
 
         if x = 0 then
             --currentRectangle <= Black;
             WhiteCounter <= 0;
             BlackCounter <= 0;
-
+            --kontrola vertikalniho posuvu
             if VerticalCounter < y_size-1 then
                 VerticalCounter <= VerticalCounter + 1;
             else
@@ -83,7 +84,7 @@ if rising_edge(clk) then
                 end if;
             end if;
         end if;
-        
+        --vykreslovani sachovnice
         case currentRectangle is
             when White =>
                 if WhiteCounter < x_size-1 then
@@ -92,9 +93,16 @@ if rising_edge(clk) then
                     WhiteCounter <= 0;
                     currentRectangle <= Black;
                 end if;
-            Red_buff_1     <= X"FF";
-            Green_buff_1   <= X"FF";
-            Blue_buff_1    <= X"FF";
+            if tlacitko = '1' then
+                Red_buff_1     <= X"FF";
+                Green_buff_1   <= X"FF";
+                Blue_buff_1    <= X"FF";
+            else
+                Red_buff_1     <= X"00";
+                Green_buff_1   <= X"00";
+                Blue_buff_1    <= X"00";
+
+            end if;
 
             when Black =>
                  if BlackCounter < x_size-1 then
@@ -104,9 +112,16 @@ if rising_edge(clk) then
                     currentRectangle <= White;
                 end if; 
 
-            Red_buff_1     <= X"00";
-            Green_buff_1   <= X"00";
-            Blue_buff_1    <= X"00";
+           if tlacitko = '0' then
+                Red_buff_1     <= X"FF";
+                Green_buff_1   <= X"FF";
+                Blue_buff_1    <= X"FF";
+            else
+                Red_buff_1     <= X"00";
+                Green_buff_1   <= X"00";
+                Blue_buff_1    <= X"00";
+
+            end if;
         end case;
     else
         Red_buff_1     <= X"00";
@@ -114,6 +129,7 @@ if rising_edge(clk) then
         Blue_buff_1    <= X"00";
     end if;
 
+        --bufferovani
         Red_buff_2      <= Red_buff_1;
         Green_buff_2    <= Green_buff_1;
         Blue_buff_2     <= Blue_buff_1;

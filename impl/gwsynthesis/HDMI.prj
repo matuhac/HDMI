@@ -4,17 +4,18 @@
     <Version>beta</Version>
     <Device id="GW1NR-9C" package="QFN88P" speed="6" partNumber="GW1NR-LV9QN88PC6/I5"/>
     <FileList>
-        <File path="D:\MojeData\Projekty\HDMI\src\Encoding.vhd" type="vhdl"/>
-        <File path="D:\MojeData\Projekty\HDMI\src\PatternGen.vhd" type="vhdl"/>
-        <File path="D:\MojeData\Projekty\HDMI\src\Top.vhd" type="vhdl"/>
-        <File path="D:\MojeData\Projekty\HDMI\src\VideoTimingGen.vhd" type="vhdl"/>
-        <File path="D:\MojeData\Projekty\HDMI\src\gowin_clkdiv\gowin_clkdiv.vhd" type="vhdl"/>
-        <File path="D:\MojeData\Projekty\HDMI\src\rPLL_unit\rPLL_unit.vhd" type="vhdl"/>
+        <File path="D:\MojeData\Projekty\HDMI\HDMI\src\Encoding.vhd" type="vhdl"/>
+        <File path="D:\MojeData\Projekty\HDMI\HDMI\src\PatternGen.vhd" type="vhdl"/>
+        <File path="D:\MojeData\Projekty\HDMI\HDMI\src\Top.vhd" type="vhdl"/>
+        <File path="D:\MojeData\Projekty\HDMI\HDMI\src\VideoTimingGen.vhd" type="vhdl"/>
+        <File path="D:\MojeData\Projekty\HDMI\HDMI\src\gowin_clkdiv\gowin_clkdiv.vhd" type="vhdl"/>
+        <File path="D:\MojeData\Projekty\HDMI\HDMI\src\rPLL_unit\rPLL_unit.vhd" type="vhdl"/>
+        <File path="D:\MojeData\Projekty\HDMI\HDMI\src\gowin_dpb\gowin_dpb.vhd" type="vhdl"/>
     </FileList>
     <OptionList>
         <Option type="disable_insert_pad" value="0"/>
         <Option type="looplimit" value="2000"/>
-        <Option type="output_file" value="D:\MojeData\Projekty\HDMI\impl\gwsynthesis\HDMI.vg"/>
+        <Option type="output_file" value="D:\MojeData\Projekty\HDMI\HDMI\impl\gwsynthesis\HDMI.vg"/>
         <Option type="print_all_synthesis_warning" value="0"/>
         <Option type="ram_rw_check" value="0"/>
         <Option type="top_module" value="Top"/>

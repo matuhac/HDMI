@@ -30,6 +30,11 @@
    "Library" : "work",
    "Path" : "D:/MojeData/Projekty/HDMI/HDMI/src/rPLL_unit/rPLL_unit.vhd",
    "Type" : "vhdl"
+  },
+  {
+   "Library" : "work",
+   "Path" : "D:/MojeData/Projekty/HDMI/HDMI/src/gowin_dpb/gowin_dpb.vhd",
+   "Type" : "vhdl"
   }
  ],
  "IncludePath" : [

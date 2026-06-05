@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Module name="Top" Lut="1">
- <SubModule name="enkodovani_red" Register="21" Alu="17" Lut="41"/>
- <SubModule name="enkodovani_green" Register="16" Alu="17" Lut="35"/>
- <SubModule name="enkodovani_blue" Register="17" Alu="17" Lut="35"/>
- <SubModule name="VidGen" Register="24" Alu="9" Lut="28"/>
- <SubModule name="Pattern" Register="25" Alu="6" Lut="42"/>
+<Module name="Top" Register="24" Alu="23" Lut="7">
+ <SubModule name="enkodovani_red" Register="25" Alu="20" Lut="71" Ssram="3"/>
+ <SubModule name="enkodovani_green" Register="25" Alu="20" Lut="73" Ssram="3"/>
+ <SubModule name="enkodovani_blue" Register="26" Alu="20" Lut="75" Ssram="3"/>
+ <SubModule name="VidGen" Register="24" Alu="9" Lut="29"/>
+ <SubModule name="Pattern" Register="25" Alu="6" Lut="43"/>
  <SubModule name="PLL_250MHz"/>
  <SubModule name="CLKDIVIDER"/>
+ <SubModule name="BRAM_Pamet" Bsram="2"/>
 </Module>

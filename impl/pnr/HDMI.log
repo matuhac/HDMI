@@ -1,7 +1,7 @@
-Reading netlist file: "D:\MojeData\Projekty\HDMI\impl\gwsynthesis\HDMI.vg"
-Parsing netlist file "D:\MojeData\Projekty\HDMI\impl\gwsynthesis\HDMI.vg" completed
+Reading netlist file: "D:\MojeData\Projekty\HDMI\HDMI\impl\gwsynthesis\HDMI.vg"
+Parsing netlist file "D:\MojeData\Projekty\HDMI\HDMI\impl\gwsynthesis\HDMI.vg" completed
 Processing netlist completed
-Reading constraint file: "D:\MojeData\Projekty\HDMI\src\HDMI.cst"
+Reading constraint file: "D:\MojeData\Projekty\HDMI\HDMI\src\HDMI.cst"
 Physical Constraint parsed completed
 Running placement......
 [10%] Placement Phase 0 completed
@@ -20,10 +20,10 @@ Bitstream generation in progress......
 Bitstream generation completed
 Running power analysis......
 [100%] Power analysis completed
-Generate file "D:\MojeData\Projekty\HDMI\impl\pnr\HDMI.power.html" completed
-Generate file "D:\MojeData\Projekty\HDMI\impl\pnr\HDMI.pin.html" completed
-Generate file "D:\MojeData\Projekty\HDMI\impl\pnr\HDMI.rpt.html" completed
-Generate file "D:\MojeData\Projekty\HDMI\impl\pnr\HDMI.rpt.txt" completed
-Generate file "D:\MojeData\Projekty\HDMI\impl\pnr\HDMI.tr.html" completed
-Thu May 21 08:36:59 2026
+Generate file "D:\MojeData\Projekty\HDMI\HDMI\impl\pnr\HDMI.power.html" completed
+Generate file "D:\MojeData\Projekty\HDMI\HDMI\impl\pnr\HDMI.pin.html" completed
+Generate file "D:\MojeData\Projekty\HDMI\HDMI\impl\pnr\HDMI.rpt.html" completed
+Generate file "D:\MojeData\Projekty\HDMI\HDMI\impl\pnr\HDMI.rpt.txt" completed
+Generate file "D:\MojeData\Projekty\HDMI\HDMI\impl\pnr\HDMI.tr.html" completed
+Fri Jun 05 13:25:02 2026
 

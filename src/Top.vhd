@@ -5,6 +5,7 @@ use ieee.numeric_std.all;
 entity Top is
 port(
     clk         :   in  std_logic;
+    tlacitko    :   in  std_logic;
     led         :   out   std_logic;
     tmds_p      :   out std_logic_vector(2 downto 0);
     tmds_n      :   out std_logic_vector(2 downto 0);
@@ -43,6 +44,24 @@ architecture behavioral of Top is
 
     signal lock_sig             : std_logic := '0';
     signal inv_lock_sig         : std_logic := '0';
+
+    --signaly pro pamet
+    --Data
+    signal Data_IN_A              :std_logic_vector(23 downto 0) := (others => '0');
+    signal Data_IN_B              :std_logic_vector(23 downto 0) := (others => '0');
+    signal Data_OUT_A             :std_logic_vector(23 downto 0) := (others => '0');
+    signal Data_OUT_B             :std_logic_vector(23 downto 0) := (others => '0');
+    --adresy
+    signal Adress_A               :unsigned(23 downto 0) := (others => '0');
+    signal Adress_B               :unsigned(23 downto 0) := (others => '0');
+    --write/read
+    signal WREA                 : std_logic := '0';
+    signal WREB                 : std_logic := '0';
+    --clock enable
+    signal CEA                 : std_logic := '0';
+    signal CEB                 : std_logic := '0';
+
+    signal BRAM_CLK             : std_logic := '0';
 
     component OSER10
         generic (
@@ -92,6 +111,7 @@ architecture behavioral of Top is
     end component;
 
 
+
 begin
 
 inv_lock_sig <= NOT lock_sig;
@@ -107,7 +127,7 @@ port map(
     v_sync      => vsync_sig,
     video_active=> video_valid_sig,
     reset       => inv_lock_sig,
-    data_in     => image_data(23 downto 16),
+    data_in     => Data_OUT_B(23 downto 16), --image_data(23 downto 16),
     data_out    => processed_image_data(29 downto 20)
 ); 
 
@@ -118,7 +138,7 @@ port map(
     v_sync      => vsync_sig,
     video_active=> video_valid_sig,
     reset       => inv_lock_sig,
-    data_in     => image_data(15 downto 8),
+    data_in     => Data_OUT_B(15 downto 8), --image_data(15 downto 8),
     data_out    => processed_image_data(19 downto 10)
 );
 
@@ -129,7 +149,7 @@ port map(
     v_sync      => vsync_sig,
     video_active=> video_valid_sig,
     reset       => inv_lock_sig,
-    data_in     => image_data(7 downto 0),
+    data_in     => Data_OUT_B(7 downto 0), --image_data(7 downto 0),
     data_out    => processed_image_data(9 downto 0)
 );
 
@@ -147,6 +167,7 @@ port map(
 Pattern: entity work.PatternGen
 port map(
     clk         => pixel_clock_25MHz,
+    tlacitko    => tlacitko,
     x           => x_sig,
     y           => y_sig,
     data        => image_data
@@ -182,6 +203,57 @@ port map(
     I => pixel_clock_25MHz_raw,
     O => pixel_clock_25MHz
 );
+
+
+
+-------------------------------------
+--BRAM-------------------------------
+-------------------------------------
+BRAM_Pamet: Entity work.Gowin_DPB
+    port map (
+        douta   => Data_OUT_A,
+        doutb   => Data_OUT_B,
+        clka    => BRAM_CLK,
+        ocea    => '0',
+        cea     => CEA,
+        reseta  => '0',
+        wrea    => WREA,
+        clkb    => BRAM_CLK,
+        oceb    => '0',
+        ceb     => CEB,
+        resetb  => '0',
+        wreb    => WREB,
+        ada     => std_logic_vector(Adress_A),
+        dina    => Data_IN_A,
+        adb     => std_logic_vector(Adress_B),
+        dinb    => Data_IN_B
+    );
+--povoleni hodin
+CEA <= '1';
+CEB <= '1';
+
+BRAM_CLK <= NOT pixel_clock_25MHz;
+
+--R/W
+WREA <= '1'; --zapis
+WREB <= '0'; --cteni
+
+DATA_IN_A <= image_data;
+Data_IN_B <= (others => '0');
+
+--Adresy
+addr_proc:process(BRAM_CLK)
+begin
+if falling_edge(BRAM_CLK) then
+    if Adress_A < 307200 then
+        Adress_A <= Adress_A + 1;
+    else
+        Adress_A <= (others => '0');
+    end if;
+end if;
+end process;
+
+Adress_B <= Adress_A;
 
 --SERDES
 Red_Serializer: OSER10
